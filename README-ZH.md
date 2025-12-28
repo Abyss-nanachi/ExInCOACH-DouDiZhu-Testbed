@@ -82,4 +82,3 @@ python run_douzero.py
 ## 贡献与反馈
 
 欢迎提交 Issues 或 Pull Requests！
- 如有疑问，请联系开发者邮箱：your-email@example.com

@@ -83,4 +83,3 @@ You can change the default model by editing the configuration in `llm_agent/mode
 ## Contributions & Feedback
 
 We welcome Issues and Pull Requests!
- If you have any questions, feel free to contact us at: **your-email@example.com**
