@@ -1,0 +1,12 @@
+torch>=1.6.0
+GitPython~=3.1.44
+gitdb2
+rlcard~=1.2.0
+
+numpy~=2.2.1
+douzero~=1.1.0
+pydantic~=2.10.5
+zhipuai~=2.1.5.20250106
+setuptools~=75.1.0
+httpx~=0.28.1
+openai~=1.61.1
